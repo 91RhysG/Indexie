@@ -1,0 +1,23 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Indexie.App"
+             xmlns:local="using:Indexie"
+             xmlns:vm="using:Indexie.ViewModels"
+             xmlns:views="using:Indexie.Views"
+             RequestedThemeVariant="Default">
+    <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
+
+    <Application.DataTemplates>
+        <DataTemplate DataType="{x:Type vm:LandingPageViewModel}">
+            <views:LandingPage />
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:SecondViewModel}">
+            <views:SecondView />
+        </DataTemplate>
+        <local:ViewLocator />
+    </Application.DataTemplates>
+
+    <Application.Styles>
+        <FluentTheme />
+    </Application.Styles>
+</Application>
